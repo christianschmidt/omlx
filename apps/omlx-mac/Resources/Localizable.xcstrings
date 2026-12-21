@@ -207,6 +207,12 @@
     "settings.experimental.qwen_ane.causal_pipeline.label" : {
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwei Blöcke gemeinsam verarbeiten"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -230,6 +236,12 @@
     "settings.experimental.qwen_ane.causal_pipeline.sub" : {
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nutzt beide ANEs und GDN. CPU-Sharing und fusionierte Down-Projektion sind deaktiviert."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -253,6 +265,12 @@
     "settings.experimental.qwen_ane.attn_q_gate.label" : {
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attention-Q-Gate auf der ANE ausführen"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -276,6 +294,12 @@
     "settings.experimental.qwen_ane.attn_q_gate.sub" : {
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Berechnung des Attention-Gates auf die ANE verlagern."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -299,6 +323,12 @@
     "settings.experimental.qwen_ane.tuner.allow_causal_pipeline" : {
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kausale 2-Chunk-Pipeline erlauben"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
@@ -37308,7 +37338,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Protokolle auf der Festplatte speichern"
+            "value" : "Protokolle auf die Festplatte speichern"
           }
         },
         "en" : {
@@ -63301,6 +63331,12 @@
       "comment" : "Throughput Bench queue label; placeholder is the number of runs ahead",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der Warteschlange: %lld Durchläufe davor, startet automatisch"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63319,6 +63355,12 @@
       "comment" : "Row label for aligned throughput benchmark prompts",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ANE-ausgerichtete Prompts"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63337,6 +63379,12 @@
       "comment" : "Explanation of the ANE-aligned throughput benchmark option",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Prompt-Token hinzufügen, damit PP4097 genau 4.096 Prefill-Zeilen erzeugt. Ausgerichtete Ergebnisse bleiben lokal."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63355,6 +63403,12 @@
       "comment" : "Row label for the throughput benchmark warm-up mode",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufwärmphase"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63373,6 +63427,12 @@
       "comment" : "Explanation of the throughput benchmark warm-up options",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der vollständige Block wird kompiliert und durchläuft den ANE-Prefill-Pfad mit 2.048 Token, bevor die Zeitmessung startet."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63391,6 +63451,12 @@
       "comment" : "Full 2048-token ANE benchmark warm-up option",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vollständig · 2.048"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63409,6 +63475,12 @@
       "comment" : "Short throughput benchmark warm-up option",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnell · 32"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63427,6 +63499,12 @@
       "comment" : "Port-conflict alert button that terminates the conflicting oMLX server",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stoppen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63445,6 +63523,12 @@
       "comment" : "Port-conflict alert button that adopts the already-running oMLX server instead of starting a new one",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übernehmen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63463,6 +63547,12 @@
       "comment" : "Tooltip on the outlined star that adds a model to favorites",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu Favoriten hinzufügen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63481,6 +63571,12 @@
       "comment" : "Tooltip on the filled star that removes a model from favorites",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorit, zum Entfernen klicken"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63499,6 +63595,12 @@
       "comment" : "Ceiling preview for the custom memory guard tier",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefinierte Obergrenze %1$@ GB → effektive Obergrenze %2$@ GB"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63517,6 +63619,12 @@
       "comment" : "Ceiling preview when the custom memory guard value is clamped by the kernel Metal limit",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefinierte Obergrenze %1$@ GB → effektive Obergrenze %2$@ GB (Metal-Limit des Kernels)"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63535,6 +63643,12 @@
       "comment" : "Ceiling preview for the reserve memory guard tiers",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frei %1$@ GB + inaktiv %2$@ GB + durch andere Apps komprimierbar %3$@ GB − Reserve %4$@ GB → Obergrenze %5$@ GB"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63553,6 +63667,12 @@
       "comment" : "Ceiling preview when the reserve tier ceiling is clamped by the kernel Metal limit",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frei %1$@ GB + inaktiv %2$@ GB + durch andere Apps komprimierbar %3$@ GB − Reserve %4$@ GB → effektive Obergrenze %5$@ GB (Metal-Limit des Kernels)"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63571,6 +63691,12 @@
       "comment" : "Warning shown when the kernel Metal wired limit is below the memory ceiling oMLX requested",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metal begrenzt oMLX auf %@ GB (iogpu.wired_limit_mb des Kernels). Im Terminal erhöhen:"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63589,6 +63715,12 @@
       "comment" : "Row label for the favorite toggle",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorit"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63607,6 +63739,12 @@
       "comment" : "Sublabel for the favorite toggle",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Modell zuerst in Modelllisten auflisten"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63625,6 +63763,12 @@
       "comment" : "Row label for optional CPU participation in Qwen MLP prefill",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MLP-Berechnungen mit der CPU teilen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63643,6 +63787,12 @@
       "comment" : "Constraint and tuning guidance for Qwen CPU prefill sharing",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erfordert einen separaten Klon des q4-Checkpoints, dessen Gleitkomma-Tensoren FP16 sind. Bei Aktivierung den ANE-MLP-Anteil neu abstimmen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63661,6 +63811,12 @@
       "comment" : "Row label for the Qwen MLP down-projection CPU workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abwärtsprojektion auf CPU"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63679,6 +63835,12 @@
       "comment" : "Sublabel explaining the Qwen down-projection CPU workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optionale Aufteilung in der zweiten Stufe. Standardmäßig deaktiviert, 20 % war der beste isolierte Ausgangspunkt."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63697,6 +63859,12 @@
       "comment" : "Row label for the Qwen MLP CPU workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MLP auf CPU"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63715,6 +63883,12 @@
       "comment" : "Sublabel explaining the Qwen MLP CPU workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gate-/Up-Ausgabekanäle werden der CPU-FP16-Matrixmultiplikation zugewiesen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63733,6 +63907,12 @@
       "comment" : "Row label for the Qwen GDN CPU workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GDN auf CPU"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63751,6 +63931,12 @@
       "comment" : "Sublabel explaining the Qwen GDN CPU workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Residuelle GDN-QKV-Kanäle werden neben ANE und GPU der CPU-FP16-Matrixmultiplikation zugewiesen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63769,6 +63955,12 @@
       "comment" : "Row label for the shared-resource CPU scheduler hint",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leistungsabhängige Planung"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63787,6 +63979,12 @@
       "comment" : "Sublabel explaining performance-aware CPU scheduling",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verteilt unabhängige CPU-Shards auf Prozessorcluster und weicht automatisch aus, wenn nicht unterstützt."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63805,6 +64003,12 @@
       "comment" : "Row label for the requested Accelerate CPU worker count",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CPU-Worker"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63823,6 +64027,12 @@
       "comment" : "Sublabel explaining the Qwen CPU worker setting",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acht ist der gemessene Ausgangspunkt. Automatisch delegiert die Worker-Auswahl an Accelerate."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63841,6 +64051,12 @@
       "comment" : "Row label for dual-ANE Qwen prefill",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beide ANEs verwenden"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63859,6 +64075,12 @@
       "comment" : "Sublabel describing dual-ANE Qwen prefill",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je eine residente Prozedurenbank an jede physische ANE binden. Auf dem M3 Ultra empfohlen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63877,6 +64099,12 @@
       "comment" : "Row label for Qwen GDN ANE acceleration",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GDN beschleunigen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63895,6 +64123,12 @@
       "comment" : "Sublabel describing Qwen GDN ANE acceleration",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auch geeignete GDN-z+qkv-Eingabeprojektionen auf ANE und GPU verteilen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63913,6 +64147,12 @@
       "comment" : "Row label for the Qwen GDN ANE workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GDN auf ANE"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63931,6 +64171,12 @@
       "comment" : "Sublabel explaining the Qwen GDN ANE workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GDN-Projektionskanäle werden beiden ANEs zugewiesen, den Rest übernimmt die GPU."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63949,6 +64195,12 @@
       "comment" : "Row label for the maximum number of Qwen GDN layers placed on ANE",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GDN-Schichtlimit"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63967,6 +64219,12 @@
       "comment" : "Sublabel explaining the maximum number of Qwen GDN ANE layers",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximale Anzahl geeigneter GDN-Schichten, die vorab bereitgestellt werden. Der gewählte Standardwert deckt 48 Schichten ab."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63985,6 +64243,12 @@
       "comment" : "Row label for the Qwen MLP ANE workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MLP auf ANE"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64003,6 +64267,12 @@
       "comment" : "Sublabel explaining the Qwen MLP ANE workload fraction",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgabekanäle werden beiden ANEs zugewiesen, den Rest übernimmt die GPU."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64021,6 +64291,12 @@
       "comment" : "Row label for the maximum number of Qwen MLP layers placed on ANE",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MLP-Schichtlimit"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64039,6 +64315,12 @@
       "comment" : "Sublabel explaining the maximum number of Qwen MLP ANE layers",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximale Anzahl geeigneter MLP-Schichten, die vorab bereitgestellt werden. Der gewählte Standardwert deckt das gemessene Modell mit 64 Schichten ab."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64057,6 +64339,12 @@
       "comment" : "Row label for the fixed Qwen ANE prompt block size",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ANE-Prompt-Block"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64075,6 +64363,12 @@
       "comment" : "Sublabel explaining the fixed Qwen ANE prompt block size",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur Prompt-Chunks mit genau dieser Tokenzahl nutzen den ANE-Pfad. 2.048 ist der gemessene Standardwert."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64093,6 +64387,12 @@
       "comment" : "Row label for the Qwen ANE intermediate tail threshold",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischenabschnitte auffüllen ab"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64111,6 +64411,12 @@
       "comment" : "Sublabel explaining Qwen ANE intermediate tail padding",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Residuelle Projektionsblöcke ab dieser Größe werden mit Nullen auf die ANE-Form aufgefüllt. Null deaktiviert das Auffüllen. Die Optimierung der ANE-Aufteilung berechnet den Übergangspunkt."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64129,6 +64435,12 @@
       "comment" : "Row label for the oQ INT8-activation prefill kernels",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qwen-Prefill mit INT8-Aktivierungen"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64147,6 +64459,12 @@
       "comment" : "Row label for the oQ A8 minimum prompt length",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimale Anzahl an Prompt-Token"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64165,6 +64483,12 @@
       "comment" : "Sublabel explaining the oQ A8 minimum prompt length",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kürzere Prompts bleiben auf dem bestehenden Pfad, auf dem der Durchlauf zur Aktivierungsquantisierung mehr kostet, als die schnellere Matrixmultiplikation einspart."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64183,6 +64507,12 @@
       "comment" : "Warning on the INT8 prefill row: INT8 activations can lower output quality",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kann die Qualität mindern"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64201,6 +64531,12 @@
       "comment" : "Sublabel describing the oQ INT8-activation prefill kernels",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experimentelle INT8-Aktivierungsquantisierung auf der GPU für unterstützte Q4/Q5/Q8-Prefill-Operationen auf Qwen3.5/3.6/3.8, Gate-/Up-Projektionen der gerouteten Experten auf Qwen3.8 Flash-Next sowie die Experten- und Attention-Projektionen von DeepSeek V4.1 und MiniMax M3. Erfordert M5 oder neuer und die nativen Kernel. Ausgaben und Modellqualität können sich ändern, einige Quantisierungsformate werden nicht beschleunigt. Nicht mit ANE-Prefill kombinierbar. Wirkt nach dem Neuladen des Modells."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64219,6 +64555,12 @@
       "comment" : "Tooltip / sublabel shown when ANE prefill can't be enabled because INT8 activation prefill is on",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qwen-INT8-Aktivierungs-Prefill deaktivieren, bevor ANE-Prefill aktiviert wird."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64237,6 +64579,12 @@
       "comment" : "Tooltip / sublabel shown when INT8 activation prefill can't be enabled because ANE prefill is on",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qwen-ANE-Prefill deaktivieren, bevor INT8-Aktivierungs-Prefill aktiviert wird."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64255,6 +64603,12 @@
       "comment" : "Tooltip / sublabel shown when a penalty or thinking-budget row is locked because VLM MTP is on",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VLM MTP deaktivieren, um diese Einstellung zu bearbeiten."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64273,6 +64627,12 @@
       "comment" : "Tooltip / sublabel shown when VLM MTP can't be enabled because penalty or grammar settings are set",
       "extractionState" : "manual",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederholungsstrafe und Präsenzstrafe entfernen und Guided Grammar ausschalten, bevor VLM MTP aktiviert wird."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
