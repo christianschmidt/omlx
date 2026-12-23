@@ -39030,7 +39030,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Update des Helfers erforderlich. Dieser Helfer läuft mit %@; dieses oMLX braucht %@ für volle Geschwindigkeit. Führe docker pull jundot/omlx-cuda-helper aus, entferne den Container omlx-helper und starte ihn mit demselben docker-run-Befehl neu."
+            "value" : "Update des Helfers erforderlich. Dieser Helfer läuft mit %@; dieses oMLX braucht %@ für volle Geschwindigkeit. Führen Sie docker pull jundot/omlx-cuda-helper aus, entfernen Sie den Container omlx-helper und starten Sie ihn mit demselben docker-run-Befehl neu."
           }
         },
         "en" : {
