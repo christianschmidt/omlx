@@ -28993,6 +28993,12 @@
     "quant.error.cancel_failed" : {
       "comment" : "Banner error when cancelling a quant task throws. Placeholder is the underlying error",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen fehlgeschlagen: %@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -29016,6 +29022,12 @@
     "quant.error.load_models" : {
       "comment" : "Banner error message when listing OQ models fails. Placeholder is the underlying error",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laden der Modelle fehlgeschlagen: %@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -29039,6 +29051,12 @@
     "quant.error.remove_failed" : {
       "comment" : "Banner error when removing a quant task throws. Placeholder is the underlying error",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen fehlgeschlagen: %@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -29098,6 +29116,12 @@
     "quant.error.start_failed" : {
       "comment" : "Banner error when starting a quant job throws. Placeholder is the underlying error",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starten fehlgeschlagen: %@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -31875,6 +31899,12 @@
     "quant.upload.error.cancel_failed" : {
       "comment" : "Error when cancelling an upload task throws. Placeholder is the underlying error",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen fehlgeschlagen: %@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -31898,6 +31928,12 @@
     "quant.upload.error.remove_failed" : {
       "comment" : "Error when removing an upload task throws. Placeholder is the underlying error",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen fehlgeschlagen: %@"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
